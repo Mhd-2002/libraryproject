@@ -1,0 +1,192 @@
+ body {
+   font-family: 'Arial', sans-serif;
+   margin: 0;
+   padding: 0;
+   background-color: #fdfdfd;
+   direction: rtl;
+ }
+
+ /* Navbar */
+ .nav-header {
+   background-color: #333;
+   color: white;
+   padding: 15px 20px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+
+ }
+
+ .nav-ul {
+   margin: auto;
+
+ }
+
+
+ .nav-ul li {
+
+   padding: 0 20px;
+ }
+
+ .logo {
+   font-size: 24px;
+   font-weight: bold;
+
+ }
+
+
+
+ /* Hero Section */
+ .hero {
+   background: url('https://images.unsplash.com/photo-1512820790803-83ca734da794') center/cover no-repeat;
+   color: white;
+   text-align: center;
+   padding: 100px 20px;
+   height: 50vh;
+
+ }
+
+ .hero h1 {
+   font-size: 48px;
+   margin-bottom: 20px;
+ }
+
+ .hero p {
+   font-size: 20px;
+ }
+
+ /* Book Section */
+ .books {
+   padding: 40px 20px;
+   text-align: center;
+ }
+
+ .books h2 {
+   margin-bottom: 30px;
+ }
+
+ .book-list {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 20px;
+   justify-content: center;
+ }
+
+ .book {
+   background-color: #fff;
+   border: 1px solid #ccc;
+   padding: 15px;
+   width: 200px;
+   border-radius: 8px;
+   box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+ }
+
+ .book img {
+   max-width: 100%;
+   height: auto;
+   border-radius: 5px;
+ }
+
+ .book h3 {
+   font-size: 18px;
+   margin: 10px 0;
+ }
+
+ .book p {
+   font-size: 14px;
+   color: #666;
+ }
+
+ .book button {
+   margin-top: 10px;
+   padding: 8px 12px;
+   background-color: #007bff;
+   color: white;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+ }
+
+ .book button:hover {
+   background-color: #0056b3;
+ }
+
+ /* Footer */
+ footer {
+   background-color: #333;
+   color: #fff;
+   text-align: center;
+   padding: 20px 0;
+   font-size: 16px;
+ }
+
+ footer .footer-content {
+   max-width: 1000px;
+   margin: 0 auto;
+   padding: 0 20px;
+ }
+
+ footer .search-email {
+   margin-top: 20px;
+ }
+
+ footer input[type="email"],
+ footer input[type="text"] {
+   padding: 10px;
+   margin-right: 10px;
+   border: 1px solid #ddd;
+   border-radius: 5px;
+   width: 300px;
+ }
+ footer button {
+   padding: 10px 15px;
+   background-color: #ffcc00;
+   border: none;
+   border-radius: 5px;
+   color: #333;
+   cursor: pointer;
+   width: 70px;
+ }
+
+ footer button:hover {
+   background-color: #ff9900;
+ }
+
+ footer form {
+   margin-bottom: 10px;
+ }
+
+ nav {
+   background-color: #333;
+   padding: 10px;
+ }
+
+ nav .logo {
+   color: #fff;
+   font-size: 24px;
+   font-weight: bold;
+   display: inline-block;
+   margin-right: 20px;
+ }
+
+ nav ul {
+   list-style: none;
+   padding: 0;
+   margin: 0;
+   display: inline-block;
+ }
+
+ nav ul li {
+   display: inline;
+   margin-left: 20px;
+ }
+
+ nav ul li a {
+   color: #fff;
+   text-decoration: none;
+   font-size: 18px;
+ }
+
+ nav ul li a:hover {
+   color: #ffcc00;
+ }
